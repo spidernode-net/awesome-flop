@@ -1,21 +1,21 @@
 # Repository activity
 
-Last commit on the default branch of every GitHub repository in the [list](README.md). Updated weekly, last on 2026-12-16 (UTC).
+Last commit on the default branch of every GitHub repository in the [list](README.md). Updated weekly, last on 2026-12-21 (UTC).
 
 "Quiet" means no commit for more than 60 days. That is normal for finished work, but check that it still matches the current runtime. "License file" only shows whether one exists in the repository root.
 
 | Repository | Last commit | Status | License file |
 | :-- | :-- | :-- | :-- |
-| [flop-labs/network](https://github.com/flop-labs/network) | 2026-12-16 | Active | Yes |
-| [kamils333/flop-watch](https://github.com/kamils333/flop-watch) | 2026-12-16 | Active | No |
-| [mahofmahof/flop-network-map](https://github.com/mahofmahof/flop-network-map) | 2026-12-16 | Active | Yes |
-| [Mariukasfak/flop-evidence-scout](https://github.com/Mariukasfak/flop-evidence-scout) | 2026-12-16 | Active | No |
+| [BeeHiveTeam/Flop_tg_bot](https://github.com/BeeHiveTeam/Flop_tg_bot) | 2026-12-21 | Active | Yes |
+| [kamils333/flop-watch](https://github.com/kamils333/flop-watch) | 2026-12-21 | Active | No |
+| [Mariukasfak/flop-evidence-scout](https://github.com/Mariukasfak/flop-evidence-scout) | 2026-12-21 | Active | No |
+| [mahofmahof/flop-network-map](https://github.com/mahofmahof/flop-network-map) | 2026-12-20 | Active | Yes |
+| [elifyvz5/flop-testnet-guide](https://github.com/elifyvz5/flop-testnet-guide) | 2026-12-19 | Active | No |
+| [flop-labs/network](https://github.com/flop-labs/network) | 2026-12-19 | Active | Yes |
+| [Makabeez/flop-pc-miner](https://github.com/Makabeez/flop-pc-miner) | 2026-12-18 | Active | Yes |
 | [tarikcaykara/flop-watch](https://github.com/tarikcaykara/flop-watch) | 2026-12-15 | Active | Yes |
-| [BeeHiveTeam/Flop_tg_bot](https://github.com/BeeHiveTeam/Flop_tg_bot) | 2026-12-13 | Active | Yes |
-| [elifyvz5/flop-testnet-guide](https://github.com/elifyvz5/flop-testnet-guide) | 2026-12-13 | Active | No |
 | [qlueID/flop-testnet-toolkit](https://github.com/qlueID/flop-testnet-toolkit) | 2026-12-13 | Active | Yes |
 | [Elfet/flop-testnet-ops](https://github.com/Elfet/flop-testnet-ops) | 2026-12-11 | Active | Yes |
-| [Makabeez/flop-pc-miner](https://github.com/Makabeez/flop-pc-miner) | 2026-12-11 | Active | Yes |
 | [creeptoonautus/flop-testnet-guide](https://github.com/creeptoonautus/flop-testnet-guide) | 2026-12-10 | Active | No |
 | [Blindripper/flop-miner](https://github.com/Blindripper/flop-miner) | 2026-12-08 | Active | No |
 | [Tayadesu/flop-testnet-miners](https://github.com/Tayadesu/flop-testnet-miners) | 2026-12-08 | Active | No |
