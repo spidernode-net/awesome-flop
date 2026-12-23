@@ -145,6 +145,7 @@ The official CLI also creates and manages testnet wallets. See [SDKs and CLI](#s
 - [BeeHive Telegram monitor](https://github.com/BeeHiveTeam/Flop_tg_bot) - Self-hosted Telegram bot for one validator. English, Russian and German.
 - [CoreNode setup](https://github.com/Core-Node-Team/Flop-Testnet) - Commands for a testnet observer node, plus a public RPC.
 - [Flop A-Z](https://github.com/gowthamaran/Flop-A-Z-) - Interactive setup tool for validators and agents.
+- [flop-seat-tools](https://github.com/withoutyoung/flop-seat-tools) - Read-only scripts for one validator seat: check for a quiet moment to restart, and save logs and heights with secrets redacted. Run by a validator operator.
 - [Operator application](https://github.com/flop-labs/network/blob/main/OPERATOR-INTAKE.md) - Official process for requesting a validator seat or joining the RPC pool.
 - [Pruned snapshot](https://snapshots.flop.network/testnet/pruned/latest.json) - Official snapshot manifest for validators.
 - [ShadowOfTime1/flop](https://github.com/ShadowOfTime1/flop) - Small scripts for validators, including the prep kit host check in one command.
