@@ -106,6 +106,7 @@ Flop Labs packages first, then community packages.
 - [Flopnode](https://flopnode.com/testnet) - Observatory with finality share, slots, stake and pay per GPU model, checked against public RPC.
 - [FlopPulse](https://mashutong.github.io/floppulse/) - Miner offers with verified signatures, network health and JSON feeds refreshed every 10 minutes.
 - [Hotspot](https://flop.silknodes.io) - Testnet monitor by Silk Nodes, with a helper for refunds from expired compute channels.
+- [Prooflines FLOP Testnet](https://prooflines.org/flop/) - Endpoints checked every minute, paid sessions with a miner lookup, a validator map, an events calendar and a read-only MCP server. Run by a validator operator.
 
 ## Wallets
 
