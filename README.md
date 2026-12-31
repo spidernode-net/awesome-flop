@@ -97,7 +97,7 @@ Flop Labs packages first, then community packages.
 
 ## Dashboards and Monitoring
 
-- [6Block FLOP Dashboard](https://flop.6block.com/en/) - Network status, public address watch, and miner throughput with recent paid jobs. English and Chinese.
+- [FLOP Dashboard](https://flop.6block.com/en/) - Network status, public address watch, miner throughput with recent paid jobs and settlement health. English and Chinese.
 - [FLOP Network Map](https://github.com/mahofmahof/flop-network-map) - Daily map of validator locations and hosting providers, built from public data.
 - [FLOP Testnet Monitor](https://flop.spidernode.net) - Live block log, validator map, finality lag, forks, committee seats and uptime leaderboard.
 - [flop-devnet-board](https://github.com/Makabeez/flop-devnet-board) - Board of the devnet miner economy covering stake, calibration and settlements.
