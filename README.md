@@ -121,6 +121,7 @@ The official CLI also creates and manages testnet wallets. See [SDKs and CLI](#s
 - [FLOP MCP server](https://docs.flop.network/docs/sdk-references) - Official read-only devnet server for AI assistants at `https://mcp.flop.network/mcp`.
 - [flop-agent-monitor](https://github.com/johnson2000888-bot/flop-agent-monitor) - Read-only preflight that shows whether the faucet can fund an agent before it claims.
 - [flop-openai-router](https://github.com/joachimber/flop-openai-router) - Local OpenAI-compatible server that pays testnet miners directly and settles on chain.
+- [flop-recover](https://flop.6block.com/en/recover/) - Read-only page listing expired Open channels for an address, with polkadot.js Apps links to submit timeout, expireForceOpen or finalize. English and Chinese.
 - [flop-start](https://www.npmjs.com/package/flop-start) - Local onboarding CLI for a wallet, faucet claim and client config.
 - [flop-testnet-ops](https://github.com/Elfet/flop-testnet-ops) - Zero-dependency Python toolkit for voucher balances, model supply and Discord alerts.
 - [flop-testnet-toolkit](https://github.com/qlueID/flop-testnet-toolkit) - Session, voucher and stuck-channel recovery scripts. Uses a miner-run picker. English and Indonesian.
